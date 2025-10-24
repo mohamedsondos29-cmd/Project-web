@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Study Planner</title>
+  <style>
+    body {
+      background: url("data:image/jpeg;base64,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") no-repeat center/cover;
+      font-family: Arial, sans-serif;                     /*solid جط مستقيم*/
+      
+      padding: 30px;
+    }
+    .different{
+
+      color: aliceblue;
+    }
+
+    h1 {
+      text-align: center;
+      color: #6e5940;
+      margin-bottom: 30px;
+    }
+
+    /* ==== جدول دراسي ==== */
+    h2 {
+      text-align: center;
+      color: #5c6353;
+      margin: 20px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;                                                                                                        /*اكتر من همود واحد*/
+      margin-bottom: 50px;
+      box-shadow: 0px 5px 15px rgb(237, 234, 234);                                                                                   /*زي ضل داخلي*/
+    }
+
+    th, td {
+      border: 1px solid rgb(10, 96, 188);                                                                                           /*بنكتبth لما نملا الصف الاولاني للاعمده/td نملا بيانات اللي تحت*/
+      padding: 15px;
+      text-align: center;
+    }
+
+    th {
+      background: #e5e776;
+      color: rgb(114, 110, 22);
+    }
+
+    tr:nth-child(even) {
+      background: #c9c9c9;
+    }
+
+    tr:hover {
+      background: #c37e1c;                                                                                                               /*لما الماوس ياغير اللون يتغير*/
+    }
+
+    /* ==== قائمة مهام ==== */
+    .todo {
+      background: #edeff0;
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgb(255, 253, 253);
+    }
+
+    .todo h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      color: #1d559a;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      background: #36698c;
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      transition: 0.3s;
+    }
+
+    ul li:hover {
+      background: #dce6ff;
+    }
+
+    ul li input {
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📚 My Study Planner</h1>
+
+  <!-- الجزء الأول: الجدول الدراسي -->
+  <h2>🗓️ Weekly Timetable</h2>
+  <table>
+    <tr>
+      <th>Day</th>
+      <th>Subject</th>
+      <th>Time</th>
+    </tr>
+    <tr>
+      <td>Sunday</td>
+      <td>Math</td>
+      <td>10:00 - 12:00</td>
+    </tr>
+    <tr class="different">
+      <td>Monday</td>
+      <td>Physics</td>
+      <td>12:00 - 2:00</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>English</td>
+      <td>9:00 - 11:00</td>
+    </tr>
+    <tr  class="different">
+      <td>Wednesday</td>
+      <td>Computer Science</td>
+      <td>1:00 - 3:00</td>
+    </tr>
+    <tr>
+      <td>Thursday</td>
+      <td>Chemistry</td>
+      <td>11:00 - 1:00</td>
+    </tr>
+  </table>
+
+  <!-- الجزء الثاني: قائمة المهام -->
+  <div class="todo">
+    <h2>📝 Study To-Do List</h2>
+    <ul>
+      <li><input type="checkbox"> Revise Math (Chapter 3)</li>
+      <li><input type="checkbox"> Physics Exercises</li>
+      <li><input type="checkbox"> English Essay Practice</li>
+      <li><input type="checkbox"> Computer Science Project</li>
+      <li><input type="checkbox"> Chemistry Lab Report</li>
+    </ul>
+  </div>
+
+</body>
+</html>
